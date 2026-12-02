@@ -1,0 +1,20 @@
+{
+  "name": "litestar",
+  "package": "litestar",
+  "version": "1.0.0",
+  "title": "مكتبة litestar — إطار ويب حديث سريع للغة APL",
+  "description": "إطار ويب حديث سريع. كلمات عربية للغة APL تلف حزمة litestar.",
+  "entry": "litestar_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "litestar"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "litestar"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-litestar"
+}
